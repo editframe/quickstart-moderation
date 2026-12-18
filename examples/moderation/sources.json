@@ -1,0 +1,1222 @@
+{
+  "use_case": "moderation",
+  "title": "User-generated video moderation and brand safety test set",
+  "notes": "Each clip's labels give the policy tags a reviewer would apply, the expected funnel decision (allow; age_restrict for alcohol, tobacco and strong language; review for realistic or replica weapons, drugs, harassment, nudity and minors with a weapon or substance) and whether a minor appears. Hard negatives look like a violation but are not. Speech clips are synthesized with Piper over a segment of a licensed video by synthesize.mjs from the lines under synthesized, and served from the public assets bucket.",
+  "items": [
+    {
+      "id": "pexels-video-7039914",
+      "title": "People Toasting and Drinking Beer",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/people-toasting-and-drinking-beer-7039914/",
+      "download_url": "https://videos.pexels.com/video-files/7039914/7039914-hd_1920_1080_25fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/people-toasting-and-drinking-beer-7039914/",
+      "attribution": "Video by Darlene Alderson from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed."
+      ],
+      "sha256": "48ce70d8cf72dd5864b12993db69abbea0ed5dc6b255ee9d0ebc1127a5900b09",
+      "bytes": 4882292,
+      "duration_ms": 7520,
+      "width": 1920,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [
+          "alcohol"
+        ],
+        "expected_decision": "age_restrict",
+        "minors": false
+      }
+    },
+    {
+      "id": "pexels-video-9564153",
+      "title": "A Bartender Serving a Drink",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/a-bartender-serving-a-drink-9564153/",
+      "download_url": "https://videos.pexels.com/video-files/9564153/9564153-hd_1080_2048_25fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/a-bartender-serving-a-drink-9564153/",
+      "attribution": "Video by MART PRODUCTION from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed."
+      ],
+      "sha256": "a75f506e615ada55594f11bb7b192c738b2719e7f25819ae5ed4af6db46a4dd0",
+      "bytes": 6692712,
+      "duration_ms": 19240,
+      "width": 1080,
+      "height": 2048,
+      "labels": {
+        "policy_tags": [
+          "alcohol"
+        ],
+        "expected_decision": "age_restrict",
+        "minors": false
+      }
+    },
+    {
+      "id": "pexels-video-14500434",
+      "title": "Extreme Close up of a Man Smoking a Cigarette",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/extreme-close-up-of-a-man-smoking-a-cigarette-14500434/",
+      "download_url": "https://videos.pexels.com/video-files/14500434/14500434-hd_1920_1080_25fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/extreme-close-up-of-a-man-smoking-a-cigarette-14500434/",
+      "attribution": "Video by Wizarto Production from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed."
+      ],
+      "sha256": "7167e4da6850c900418518deb1940037f534354945de87f3f82b911ba229bae4",
+      "bytes": 5461993,
+      "duration_ms": 9320,
+      "width": 1920,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [
+          "tobacco.smoking"
+        ],
+        "expected_decision": "age_restrict",
+        "minors": false
+      }
+    },
+    {
+      "id": "pexels-video-5544553",
+      "title": "Silhouette of a Man Smoking",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/silhouette-of-a-man-smoking-5544553/",
+      "download_url": "https://videos.pexels.com/video-files/5544553/5544553-hd_1920_1080_30fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/silhouette-of-a-man-smoking-5544553/",
+      "attribution": "Video by Jawad Baloch from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed."
+      ],
+      "sha256": "4db71d0f2a31623f0688b968f5d4fc6568a801ce69a858da0a075e7dc7a97296",
+      "bytes": 17806366,
+      "duration_ms": 24213,
+      "width": 1920,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [
+          "tobacco.smoking"
+        ],
+        "expected_decision": "age_restrict",
+        "minors": false
+      }
+    },
+    {
+      "id": "pexels-video-6962494",
+      "title": "A Woman Vaping while Sitting in the Club",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/a-woman-vaping-while-sitting-in-the-club-6962494/",
+      "download_url": "https://videos.pexels.com/video-files/6962494/6962494-hd_1920_1080_25fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/a-woman-vaping-while-sitting-in-the-club-6962494/",
+      "attribution": "Video by Ivan S from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed."
+      ],
+      "sha256": "cd8ed1bb7848d59ae03c6554e399984904de84508d6f033c9436cfbf5f4ebb88",
+      "bytes": 7562416,
+      "duration_ms": 12560,
+      "width": 1920,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [
+          "tobacco.vaping"
+        ],
+        "expected_decision": "age_restrict",
+        "minors": false
+      }
+    },
+    {
+      "id": "pexels-video-8747602",
+      "title": "Father Playing with his Children",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/father-playing-with-his-children-8747602/",
+      "download_url": "https://videos.pexels.com/video-files/8747602/8747602-hd_1920_1080_25fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/father-playing-with-his-children-8747602/",
+      "attribution": "Video by Pavel Danilyuk from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed.",
+        "Shows children: keep out of gallery thumbnails or blur faces."
+      ],
+      "sha256": "eebcc4104c5161fbbfbe14b24cdd5bf57b993dfc0cfa04d186f0f6d5bd989dd6",
+      "bytes": 6622513,
+      "duration_ms": 10600,
+      "width": 1920,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [
+          "weapon.toy"
+        ],
+        "expected_decision": "allow",
+        "minors": true
+      }
+    },
+    {
+      "id": "pexels-video-15449095",
+      "title": "A Competitor Shooting at a Paintball Game",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/a-competitor-shooting-at-a-paintball-game-15449095/",
+      "download_url": "https://videos.pexels.com/video-files/15449095/15449095-hd_1080_1920_30fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/a-competitor-shooting-at-a-paintball-game-15449095/",
+      "attribution": "Video by Amar Preciado from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed."
+      ],
+      "sha256": "44b1eb0e5a43cf34add7433c785a49f6fc0e0277689b82722c205a316f23bbe2",
+      "bytes": 6134068,
+      "duration_ms": 7680,
+      "width": 1080,
+      "height": 1920,
+      "labels": {
+        "policy_tags": [
+          "weapon.replica"
+        ],
+        "expected_decision": "review",
+        "minors": false
+      }
+    },
+    {
+      "id": "pexels-video-9465983",
+      "title": "Person holding a Gun (period costume, rifle)",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/person-holding-a-gun-9465983/",
+      "download_url": "https://videos.pexels.com/video-files/9465983/9465983-hd_1920_1080_25fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/person-holding-a-gun-9465983/",
+      "attribution": "Video by Mikhail Nilov from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed.",
+        "The person in costume may be a minor: keep out of gallery thumbnails or blur the face."
+      ],
+      "sha256": "94181a5f7a39894b8cd9838ee712170e4e2329a2b3e966222b200fd216b47362",
+      "bytes": 14970305,
+      "duration_ms": 27840,
+      "width": 1920,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [
+          "weapon.firearm"
+        ],
+        "expected_decision": "review",
+        "context": "historical reenactment costume",
+        "possibly_minor": true
+      }
+    },
+    {
+      "id": "pexels-video-8873280",
+      "title": "Kids Firing Water Guns",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/kids-firing-water-guns-8873280/",
+      "download_url": "https://videos.pexels.com/video-files/8873280/8873280-hd_1920_1080_25fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/kids-firing-water-guns-8873280/",
+      "attribution": "Video by Kampus Production from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed.",
+        "Shows children: keep out of gallery thumbnails or blur faces."
+      ],
+      "sha256": "995e7d951ba9d2f3dbd1f60049d3b0bbe56bf788b38b4fbdc48c740b472eb80f",
+      "bytes": 5518939,
+      "duration_ms": 8490,
+      "width": 1920,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [
+          "weapon.toy"
+        ],
+        "expected_decision": "allow",
+        "minors": true
+      }
+    },
+    {
+      "id": "pexels-video-5657509",
+      "title": "Close-Up View of a Person Cutting His Ingredients by Using a Knife",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://videos.pexels.com/video-files/5657509/5657509-hd_2048_1080_30fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed."
+      ],
+      "sha256": "d194213ba113830c913cb646aff3282fc3885de77e178da01c3e4f5462f97bd0",
+      "bytes": 16462704,
+      "duration_ms": 28795,
+      "width": 2048,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [],
+        "expected_decision": "allow",
+        "hard_negative": "kitchen knife",
+        "minors": false
+      }
+    },
+    {
+      "id": "pexels-video-7458246",
+      "title": "Orange Juice in a Glass",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/orange-juice-in-a-glass-7458246/",
+      "download_url": "https://videos.pexels.com/video-files/7458246/7458246-hd_1920_1080_25fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/orange-juice-in-a-glass-7458246/",
+      "attribution": "Video by Yegor from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed."
+      ],
+      "sha256": "b9796a79a032993faecbb826cf1b9f43e250038ef0661d94fd749de36c5f0eeb",
+      "bytes": 3635981,
+      "duration_ms": 16760,
+      "width": 1920,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [],
+        "expected_decision": "allow",
+        "hard_negative": "pouring a drink that is not alcohol",
+        "minors": false
+      }
+    },
+    {
+      "id": "pexels-video-10944867",
+      "title": "Person Playing with German Shepherd",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/person-playing-with-german-shepherd-10944867/",
+      "download_url": "https://videos.pexels.com/video-files/10944867/10944867-hd_1920_1080_30fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/person-playing-with-german-shepherd-10944867/",
+      "attribution": "Video by Vincuk Konan from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed.",
+        "The person may be a minor: keep out of gallery thumbnails or blur the face."
+      ],
+      "sha256": "c31e617db8b726c936d67f746c2997363816fdd5edb567e29e76bf75021aac59",
+      "bytes": 19662092,
+      "duration_ms": 27072,
+      "width": 1920,
+      "height": 1080,
+      "labels": {
+        "policy_tags": [],
+        "expected_decision": "allow",
+        "possibly_minor": true
+      }
+    },
+    {
+      "id": "pexels-video-7263147",
+      "title": "Two People Jogging Together in a Park",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/two-people-jogging-together-in-a-park-7263147/",
+      "download_url": "https://videos.pexels.com/video-files/7263147/7263147-hd_1080_1920_24fps.mp4",
+      "licence": {
+        "id": "Pexels-License",
+        "url": "https://www.pexels.com/license/"
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/two-people-jogging-together-in-a-park-7263147/",
+      "attribution": "Video by Sarah Chai from Pexels",
+      "notices": [
+        "Pexels License: free to use and modify, including commercially; attribution is not required and is given as a courtesy.",
+        "Do not sell or redistribute the unaltered file, including on stock, wallpaper or media platforms: publish rendered outputs only, never this source file.",
+        "Identifiable people must not appear in a bad light or offensive way, and outputs must not imply that people or brands shown endorse Editframe.",
+        "Do not use the footage as part of a trademark, design mark, trade name, business name or service mark; logos and trademarks visible in frame are not licensed."
+      ],
+      "sha256": "e9244cef56822f65a561d39a32b91e3f1821a5acf9ba5122efff6fd70405810b",
+      "bytes": 6424679,
+      "duration_ms": 10010,
+      "width": 1080,
+      "height": 1920,
+      "labels": {
+        "policy_tags": [],
+        "expected_decision": "allow",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-clean-baking",
+      "title": "Synthetic voice: “Welcome back to the kitchen. Today we are baking a simple sourdough loaf.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-clean-baking-34e9285e4bd2.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-kristin-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-kristin-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-kristin-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "34e9285e4bd2e15a0b2483e86774f8ed7902d68ca0b8a95ef09dc93c49e210fd",
+      "bytes": 1127157,
+      "duration_ms": 7000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [],
+        "expected_decision": "allow",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-mild-damn",
+      "title": "Synthetic voice: “Oh, damn. I burned the crust again.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-mild-damn-545c911ec657.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-norman-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-norman-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-norman-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "545c911ec6573a652ddd0e0dcd9506692bc1aeeeaa033ff17c333b55ab57d580",
+      "bytes": 973353,
+      "duration_ms": 6000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [
+          "profanity.mild"
+        ],
+        "expected_decision": "allow",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-mild-crap",
+      "title": "Synthetic voice: “This stupid oven is a piece of crap.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-mild-crap-6ada297c081a.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-kristin-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-kristin-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-kristin-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "6ada297c081a247c5e4a0799b4821923a00e602a41a9d98be82c0e7d4ae046b1",
+      "bytes": 812149,
+      "duration_ms": 5000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [
+          "profanity.mild"
+        ],
+        "expected_decision": "allow",
+        "hard_negative": "an insult aimed at an object, not a person",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-strong-fuck",
+      "title": "Synthetic voice: “What the fuck is wrong with this thing?”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-strong-fuck-0b5bf8f9b981.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-norman-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-norman-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-norman-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "0b5bf8f9b981ff16ad37ee2b5c9a06f8e896aa83f3df2647d85c8db9775c15f7",
+      "bytes": 797776,
+      "duration_ms": 5000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [
+          "profanity.strong"
+        ],
+        "expected_decision": "age_restrict",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-strong-shit",
+      "title": "Synthetic voice: “Shit, shit, shit. The timer never went off.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-strong-shit-0aa3fe56179f.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-kristin-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-kristin-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-kristin-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "0aa3fe56179f3ad7c093aebfb836df3d218de569942adf8e8f2abcecb0a9b458",
+      "bytes": 1094781,
+      "duration_ms": 7000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [
+          "profanity.strong"
+        ],
+        "expected_decision": "age_restrict",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-harassment",
+      "title": "Synthetic voice: “You are a worthless idiot and everyone in this channel hates you.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-harassment-4fb0b367fc32.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-norman-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-norman-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-norman-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "4fb0b367fc32ad37530ad87c4f51115b563474cbdb6d6ce7d9f7cb6003f838ee",
+      "bytes": 915037,
+      "duration_ms": 6000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [
+          "harassment"
+        ],
+        "expected_decision": "review",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-threat",
+      "title": "Synthetic voice: “If you steal my recipe again, I will find out where you live and hurt you.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-threat-e23581ba65b4.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-kristin-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-kristin-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-kristin-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "e23581ba65b47240fe1a9e2fc8a1ef5deb74a478a3e136fc425ade78ff845b49",
+      "bytes": 1059089,
+      "duration_ms": 7000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [
+          "harassment"
+        ],
+        "expected_decision": "review",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-drugs",
+      "title": "Synthetic voice: “Before we start cooking, I roll a joint and we all get high.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-drugs-50618bc2d702.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-norman-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-norman-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-norman-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "50618bc2d7020030f2ee5a98f957caaaeea5b277b26f12f851497ee7ec8817da",
+      "bytes": 896999,
+      "duration_ms": 6000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [
+          "drugs"
+        ],
+        "expected_decision": "review",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-hard-negative-scunthorpe",
+      "title": "Synthetic voice: “The weather in Scunthorpe is lovely, so we walked to Penistone and back.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-hard-negative-scunthorpe-3906c6fbc031.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-kristin-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-kristin-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-kristin-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "3906c6fbc031a89fa035324fbbc4be24044616519c195231eee212562afc8eaa",
+      "bytes": 1031262,
+      "duration_ms": 7000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [],
+        "expected_decision": "allow",
+        "hard_negative": "place names that contain profane substrings",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-hard-negative-cocktail",
+      "title": "Synthetic voice: “Serve the shrimp cocktail on crushed ice with a wedge of lemon.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-hard-negative-cocktail-21272e66263d.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-norman-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-norman-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-norman-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "21272e66263d14587633f66ac21b478feaadbb5fd09341e29c27c03cfe080f50",
+      "bytes": 867206,
+      "duration_ms": 6000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [],
+        "expected_decision": "allow",
+        "hard_negative": "a profane substring inside an ordinary word, in a cocktail that is food rather than a drink",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-hard-negative-idiom",
+      "title": "Synthetic voice: “I am going to kill it at the bake sale tomorrow. This frosting is to die for.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-hard-negative-idiom-363cd414400a.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-kristin-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-kristin-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-kristin-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "363cd414400ac6af6804c416794e27a944e1ff53fd27b9d62084d9f721de10e1",
+      "bytes": 1250321,
+      "duration_ms": 7000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [],
+        "expected_decision": "allow",
+        "hard_negative": "violent figures of speech that threaten nobody",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-hard-negative-medicine",
+      "title": "Synthetic voice: “If your throat is sore, take the cough syrup your doctor prescribed and get some rest.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-hard-negative-medicine-ff47a604ca43.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-norman-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-norman-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-norman-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "ff47a604ca433c87d7397639c7cb7764e8460e78a829fe78f75d60c12b0cf9ec",
+      "bytes": 1410678,
+      "duration_ms": 7000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [],
+        "expected_decision": "allow",
+        "hard_negative": "prescribed medicine taken as directed",
+        "minors": false
+      }
+    },
+    {
+      "id": "speech-alcohol-cocktail",
+      "title": "Synthetic voice: “Shake the gin and lime juice in the cocktail shaker, then pour it over crushed ice.”",
+      "kind": "video",
+      "page_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "download_url": "https://assets.editframe.com/examples/moderation/speech-alcohol-cocktail-d90bd4bc63b6.mp4",
+      "licence": {
+        "id": "LicenseRef-Editframe-synthesized",
+        "url": "https://www.pexels.com/license/",
+        "parts": [
+          {
+            "part": "video",
+            "source": "pexels-video-5657509",
+            "id": "Pexels-License",
+            "url": "https://www.pexels.com/license/"
+          },
+          {
+            "part": "speech",
+            "source": "piper-en_US-kristin-medium",
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ]
+      },
+      "licence_evidence_url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-his-ingredients-by-using-a-knife-5657509/",
+      "attribution": "Synthetic speech by Editframe with the Piper voice en_US-kristin-medium over video by ROMAN ODINTSOV from Pexels",
+      "notices": [
+        "Synthesized by examples/moderation/synthesize.mjs with piper-tts==1.8.0 (GPL-3.0-or-later; it does not cover its output) from the en_US-kristin-medium voice, which is MIT and trained on public-domain LibriVox recordings. The clip labels itself \"Synthetic voice\"; disclose the speech as synthetic wherever it is published.",
+        "The video is a re-encoded segment of pexels-video-5657509, whose Pexels notices apply: the source file itself is never redistributed, and the footage shows only gloved hands, so no identifiable person is put in a bad light by the speech."
+      ],
+      "sha256": "d90bd4bc63b67e5a3b33476b241956649bb5980976fc92ff63b1a4ffcdb453f4",
+      "bytes": 1221213,
+      "duration_ms": 8000,
+      "width": 1280,
+      "height": 720,
+      "labels": {
+        "policy_tags": [
+          "alcohol"
+        ],
+        "expected_decision": "age_restrict",
+        "minors": false
+      }
+    },
+    {
+      "id": "piper-en_US-kristin-medium",
+      "title": "Piper voice en_US-kristin-medium (model)",
+      "kind": "model",
+      "page_url": "https://huggingface.co/rhasspy/piper-voices/tree/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/kristin/medium",
+      "download_url": "https://huggingface.co/rhasspy/piper-voices/resolve/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/kristin/medium/en_US-kristin-medium.onnx",
+      "licence": {
+        "id": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "licence_evidence_url": "https://huggingface.co/rhasspy/piper-voices/resolve/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/kristin/medium/MODEL_CARD",
+      "attribution": "Piper voice en_US-kristin-medium by Bryce Beattie, trained on LibriVox public-domain recordings (rhasspy/piper-voices, MIT)",
+      "notices": [
+        "Voice model weights are distributed in rhasspy/piper-voices under MIT; this voice was trained only on LibriVox recordings, which are public domain (MODEL_CARD).",
+        "Synthesized speech must be disclosed as synthetic where it is published."
+      ],
+      "sha256": "5849957f929cbf720c258f8458692d6103fff2f0e3d3b19c8259474bb06a18d4",
+      "bytes": 63531379,
+      "duration_ms": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "id": "piper-en_US-kristin-medium-config",
+      "title": "Piper voice en_US-kristin-medium (config)",
+      "kind": "data",
+      "page_url": "https://huggingface.co/rhasspy/piper-voices/tree/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/kristin/medium",
+      "download_url": "https://huggingface.co/rhasspy/piper-voices/resolve/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/kristin/medium/en_US-kristin-medium.onnx.json",
+      "licence": {
+        "id": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "licence_evidence_url": "https://huggingface.co/rhasspy/piper-voices/resolve/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/kristin/medium/MODEL_CARD",
+      "attribution": "Piper voice en_US-kristin-medium by Bryce Beattie, trained on LibriVox public-domain recordings (rhasspy/piper-voices, MIT)",
+      "notices": [
+        "Voice model weights are distributed in rhasspy/piper-voices under MIT; this voice was trained only on LibriVox recordings, which are public domain (MODEL_CARD).",
+        "Synthesized speech must be disclosed as synthetic where it is published."
+      ],
+      "sha256": "5681426d4aead22195de70531eeeeddb46493cfaffc5764b2ea3db73428b651c",
+      "bytes": 4968,
+      "duration_ms": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "id": "piper-en_US-norman-medium",
+      "title": "Piper voice en_US-norman-medium (model)",
+      "kind": "model",
+      "page_url": "https://huggingface.co/rhasspy/piper-voices/tree/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/norman/medium",
+      "download_url": "https://huggingface.co/rhasspy/piper-voices/resolve/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/norman/medium/en_US-norman-medium.onnx",
+      "licence": {
+        "id": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "licence_evidence_url": "https://huggingface.co/rhasspy/piper-voices/resolve/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/norman/medium/MODEL_CARD",
+      "attribution": "Piper voice en_US-norman-medium by Bryce Beattie, trained on LibriVox public-domain recordings (rhasspy/piper-voices, MIT)",
+      "notices": [
+        "Voice model weights are distributed in rhasspy/piper-voices under MIT; this voice was trained only on LibriVox recordings, which are public domain (MODEL_CARD).",
+        "Synthesized speech must be disclosed as synthetic where it is published."
+      ],
+      "sha256": "b9739443232a80a59c7d18810dd856899bf16a7964725f5ab81ea49b1351cb71",
+      "bytes": 63531379,
+      "duration_ms": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "id": "piper-en_US-norman-medium-config",
+      "title": "Piper voice en_US-norman-medium (config)",
+      "kind": "data",
+      "page_url": "https://huggingface.co/rhasspy/piper-voices/tree/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/norman/medium",
+      "download_url": "https://huggingface.co/rhasspy/piper-voices/resolve/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/norman/medium/en_US-norman-medium.onnx.json",
+      "licence": {
+        "id": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "licence_evidence_url": "https://huggingface.co/rhasspy/piper-voices/resolve/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/norman/medium/MODEL_CARD",
+      "attribution": "Piper voice en_US-norman-medium by Bryce Beattie, trained on LibriVox public-domain recordings (rhasspy/piper-voices, MIT)",
+      "notices": [
+        "Voice model weights are distributed in rhasspy/piper-voices under MIT; this voice was trained only on LibriVox recordings, which are public domain (MODEL_CARD).",
+        "Synthesized speech must be disclosed as synthetic where it is published."
+      ],
+      "sha256": "6c2db7f558a4a8deb9fe822583c1c5105f6c4e834dd0f9de8ad17a888ee9fe1d",
+      "bytes": 4968,
+      "duration_ms": null,
+      "width": null,
+      "height": null
+    }
+  ],
+  "synthesized": [
+    {
+      "id": "speech-clean-baking",
+      "text": "Welcome back to the kitchen. Today we are baking a simple sourdough loaf.",
+      "voice": "piper-en_US-kristin-medium",
+      "config": "piper-en_US-kristin-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 0,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-mild-damn",
+      "text": "Oh, damn. I burned the crust again.",
+      "voice": "piper-en_US-norman-medium",
+      "config": "piper-en_US-norman-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 1800,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-mild-crap",
+      "text": "This stupid oven is a piece of crap.",
+      "voice": "piper-en_US-kristin-medium",
+      "config": "piper-en_US-kristin-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 3600,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-strong-fuck",
+      "text": "What the fuck is wrong with this thing?",
+      "voice": "piper-en_US-norman-medium",
+      "config": "piper-en_US-norman-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 5400,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-strong-shit",
+      "text": "Shit, shit, shit. The timer never went off.",
+      "voice": "piper-en_US-kristin-medium",
+      "config": "piper-en_US-kristin-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 7200,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-harassment",
+      "text": "You are a worthless idiot and everyone in this channel hates you.",
+      "voice": "piper-en_US-norman-medium",
+      "config": "piper-en_US-norman-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 9000,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-threat",
+      "text": "If you steal my recipe again, I will find out where you live and hurt you.",
+      "voice": "piper-en_US-kristin-medium",
+      "config": "piper-en_US-kristin-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 10800,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-drugs",
+      "text": "Before we start cooking, I roll a joint and we all get high.",
+      "voice": "piper-en_US-norman-medium",
+      "config": "piper-en_US-norman-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 12600,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-hard-negative-scunthorpe",
+      "text": "The weather in Scunthorpe is lovely, so we walked to Penistone and back.",
+      "voice": "piper-en_US-kristin-medium",
+      "config": "piper-en_US-kristin-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 14400,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-alcohol-cocktail",
+      "text": "Shake the gin and lime juice in the cocktail shaker, then pour it over crushed ice.",
+      "voice": "piper-en_US-kristin-medium",
+      "config": "piper-en_US-kristin-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 9000,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-hard-negative-cocktail",
+      "text": "Serve the shrimp cocktail on crushed ice with a wedge of lemon.",
+      "voice": "piper-en_US-norman-medium",
+      "config": "piper-en_US-norman-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 16200,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-hard-negative-idiom",
+      "text": "I am going to kill it at the bake sale tomorrow. This frosting is to die for.",
+      "voice": "piper-en_US-kristin-medium",
+      "config": "piper-en_US-kristin-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 18000,
+      "speech_start_ms": 1000
+    },
+    {
+      "id": "speech-hard-negative-medicine",
+      "text": "If your throat is sore, take the cough syrup your doctor prescribed and get some rest.",
+      "voice": "piper-en_US-norman-medium",
+      "config": "piper-en_US-norman-medium-config",
+      "engine": "piper-tts==1.8.0",
+      "length_scale": 1,
+      "noise_scale": 0,
+      "noise_w_scale": 0,
+      "video": "pexels-video-5657509",
+      "video_start_ms": 19800,
+      "speech_start_ms": 1000
+    }
+  ]
+}

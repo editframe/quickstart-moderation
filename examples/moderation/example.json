@@ -1,0 +1,6 @@
+{
+  "name": "example-moderation",
+  "review": "approve",
+  "max_in_flight": 8,
+  "deliverable_outputs": ["adjudicate"]
+}

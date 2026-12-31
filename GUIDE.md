@@ -7,7 +7,7 @@ This pipeline moderates user-generated video under a written policy. A nudity cl
 The example ran on a labelled test set of 26 clips: 13 stock videos and 13 lines spoken by a synthetic voice over kitchen footage, including look-alikes that the policy allows, such as a place name that contains a swear word. All 26 decisions matched their labels. [Explore the example](https://editframe.com/factory/examples/moderation) to see the input, workflow, and outputs together.
 
 > [!NOTE]
-> The `adjudicate` step is an `llm` step. Editframe enables pipelines, and `llm` steps, for an organization after you [tell us about your footage](https://editframe.com/factory#contact).
+> The `adjudicate` step is an `llm` step. See [model inputs and limits](https://editframe.com/docs/api/pipelines#step-types).
 
 ## What it produces
 

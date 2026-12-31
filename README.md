@@ -6,7 +6,7 @@ Decide whether each upload is shown to everyone, restricted to adults or held fo
 
 ## Quick start
 
-Use Node.js 24 and npm. You need an Editframe organization with [Pipelines and LLM steps enabled](https://editframe.com/factory#contact). Hosted processing can incur charges.
+Use Node.js 24 and npm. You need an Editframe organization. Hosted processing can incur charges.
 
 ```bash
 git clone https://github.com/editframe/quickstart-moderation.git
